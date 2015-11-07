@@ -8,7 +8,7 @@ How ever to add the balance difficult curve HQM and progression was united to gi
 
 When you start off in Divergence a great deal of the mods included are locked behind research quest. The concept is pretty simple once you get the hang of it. The tutorial section of the temple (Hall Of Legends) Will help guide you on your path.
 
-When you reach the 3rd quest called **++The Temple++** you will find a chair
+When you reach the 3rd quest called ++**The Temple**++ you will find a chair
 
 ![A chair.](block:beyondrealitycore:chair:0)
 
