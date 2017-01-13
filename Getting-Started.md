@@ -15,7 +15,7 @@ Once you have built yourself a small base and started collecting and processing 
 
 ###Getting started with Tech#
 
-Once you unlock Buildcraft with steel from your High Oven, Your next step is going to be to build **Lasers** and an **Assembly Table**. Using these is going to be your way forward. *The easiest way to power the lasers at this point is combustion engines powered by charcoal. Four engines will fully power 1 laser.*
+Once you unlock Buildcraft with steel from your High Oven, Your next step is going to be to build **Lasers** and an **Assembly Table**. Using these is going to be your way forward. *The easiest way to power the lasers at this point is stirling engines powered by charcoal. Four engines will fully power 1 laser.*
 
 Use this to create **20 'Exceptional Tech Augmentation's** and unlock *Modular Systems*. Create yourself a modular crusher core and any size housing for it *(A great entry level modular system uses a 7*7*7 box with 9x Brick blocks, 56x sandstone block and the rest cobble. This will give you 6x processing and a higher speed with a slight drop in efficiency)* For now power this with a solid fuel power bank, and replace it with a RF power bank later.
 
