@@ -13,7 +13,7 @@ Ensure you have at least a **Mill, Tinkers Smeltery, Tinkers High Oven** and ple
 
 Once you have built yourself a small base and started collecting and processing ores in your mill you can journey into more advanced knowledge!
 
-###Getting started with Tech#
+### Getting started with Tech #
 
 Once you unlock Buildcraft with steel from your High Oven, Your next step is going to be to build **Lasers** and an **Assembly Table**. Using these is going to be your way forward. *The easiest way to power the lasers at this point is stirling engines powered by charcoal. Four engines will fully power 1 laser.*
 
